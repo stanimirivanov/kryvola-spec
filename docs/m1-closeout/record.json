@@ -1,0 +1,224 @@
+{
+  "archive": {
+    "bytes": 64050,
+    "members": {
+      "owner-acceptance.txt": {
+        "bytes": 341,
+        "sha256": "7f4899db84ac74c5056a1688c64e986e2692e1a37f248133ca72088e4b6972ce"
+      },
+      "plan-of-record.md": {
+        "bytes": 64030,
+        "sha256": "fea51392f0dd763bf9be7450e39515ef4c2333f08c88790a4a5bd674bfced399"
+      },
+      "platform/.github/workflows/integration.yml": {
+        "bytes": 8360,
+        "sha256": "e82536c61bcf2ff212e15c6d9e467997c55cdb48e41e345870961b87257b746a"
+      },
+      "platform/config/foundation.json": {
+        "bytes": 206,
+        "sha256": "3ff46afbbbc9e511ef03f43ee71ea89c157756cbd4daa5c2176e5a48f584e3f6"
+      },
+      "platform/config/m1.lock.json": {
+        "bytes": 16569,
+        "sha256": "a89db3505a3c2f1effacc2c8ea9393b64500ceec3851442574e1c55e70c64728"
+      },
+      "platform/evidence/m1-supported-envelope.json": {
+        "bytes": 18682,
+        "sha256": "1f48c71102fe1bdae58006885d5d4fbf05860e924923a1b53f4775a97b491e3c"
+      },
+      "provenance/jobs.json": {
+        "bytes": 21031,
+        "sha256": "4f8d4bda132fb083ceb0c54981f7a003b6d62d975d68b1b2f1e3917944cd75c5"
+      },
+      "provenance/run.json": {
+        "bytes": 404,
+        "sha256": "dea1712a4289b0a97e9c11ebabbdb0943834f0e13dd6cfcf9d49aa63339f34d8"
+      },
+      "provenance/verification.json": {
+        "bytes": 936,
+        "sha256": "9e54fa8ebbb37bd16e56f0bff6563bd8654021f14e3f2944fb16e78498b8dbba"
+      },
+      "qualification/m1-complete-disclosure-report/m1-disclosure-report.json": {
+        "bytes": 19755,
+        "sha256": "56602a6f251ade1b2a928547d89e2cfbe569ea6112ad52d10f0adc12923d1a65"
+      },
+      "qualification/m1-complete-recovery-report/m1-recovery-report.json": {
+        "bytes": 26997,
+        "sha256": "3e9f38fc039771f37ac9b5a7ce096da507005e27afa924b5934f4ff5c948354e"
+      },
+      "qualification/m1-disclosure-cancellation/m1-disclosure-report.json": {
+        "bytes": 7536,
+        "sha256": "f31f764374ae42a21263830acdcd7890f78bb818806b95357686b83acbe4e987"
+      },
+      "qualification/m1-disclosure-identity/m1-disclosure-report.json": {
+        "bytes": 6358,
+        "sha256": "d5d3fa98e863d572426a4db08666bbeb0cb301403db49ab3a8a2af6f76c21d2d"
+      },
+      "qualification/m1-disclosure-owner/m1-disclosure-report.json": {
+        "bytes": 6242,
+        "sha256": "abcd6d37ada75af1fca1ab056bef58a268b9c35f274ff702b7d799022f6282c8"
+      },
+      "qualification/m1-public-admission-observations/m1-admission-report.json": {
+        "bytes": 247,
+        "sha256": "f28238f708eb09d31f966ed1baef0ea5804d95ad63a838840059c1d76115d513"
+      },
+      "qualification/m1-public-startup-observations/m1-inference-report.json": {
+        "bytes": 2181,
+        "sha256": "dae6d185b673d41c9a2592cf7c20273d02f1cae5c8d1a4bc41a203c23adf2e10"
+      },
+      "qualification/m1-public-startup-observations/m1-local-isolation.json": {
+        "bytes": 3788,
+        "sha256": "2951b350cb34628016fda0719bc1dae6df39308aec42d63a15f5627df40e3750"
+      },
+      "qualification/m1-public-startup-observations/m1-report.json": {
+        "bytes": 459,
+        "sha256": "8d1768ab1b6b2d45f867abf68f41921f0509262ae0bc7e00c7ca699829070d9f"
+      },
+      "qualification/m1-public-startup-observations/m1-supported-envelope.json": {
+        "bytes": 13009,
+        "sha256": "8ea794b53bb6ac80f36532e24e36e6a43a62db7fbb60e3497be5499b37f3a2bf"
+      },
+      "qualification/m1-public-worker-isolation/m1-cluster-isolation.json": {
+        "bytes": 3751,
+        "sha256": "ebc9a4e9872e1e0cfb3df0196f59d7c2d8264df5b47db21b0bfe9f4a579d6d6a"
+      },
+      "qualification/m1-recovery-artifacts/m1-recovery-report.json": {
+        "bytes": 7041,
+        "sha256": "67a5f3d8f66534938738c4efc9fd0d963880a4937b8abcab74880a2a4a6ffb92"
+      },
+      "qualification/m1-recovery-dispatch/m1-recovery-report.json": {
+        "bytes": 7182,
+        "sha256": "42461ad432d1dbc1a0798f9f1ea7eb74465423d31f5968c0d74a26a4fcae1104"
+      },
+      "qualification/m1-recovery-durability/m1-recovery-report.json": {
+        "bytes": 7219,
+        "sha256": "b6b2c777771331b7295d447c5626a46d97c8b6ed2e469af0e48609d85d6517c1"
+      },
+      "qualification/m1-recovery-notifications/m1-recovery-report.json": {
+        "bytes": 7359,
+        "sha256": "6cebc111478eb3ce48cc7f06e86c3b3b49c17c86ddba308b07784437f576860d"
+      },
+      "releases/engines/manifest.json": {
+        "bytes": 1847,
+        "sha256": "1b1d661cadb74bd503f866cf6a081dc82c5afc327dbe0663c80bb2217ce63b42"
+      },
+      "releases/engines/manifest.sigstore.json": {
+        "bytes": 10699,
+        "sha256": "58533737a82b38238b3f081fa79bc02d638b18b87afc0aad4084cb316e8914b6"
+      },
+      "releases/engines/owner-approval.json": {
+        "bytes": 485,
+        "sha256": "19f5adcc052a0f3f381319e76cde0d19afcaf37c4fa904b99c251af20f130769"
+      },
+      "releases/engines/provenance.json": {
+        "bytes": 2393,
+        "sha256": "4a81c709a9f50b3a11374943c119d6585391b17a0373f2d8ec81b3cf31f4ac4b"
+      },
+      "releases/fabric/manifest.json": {
+        "bytes": 2096,
+        "sha256": "9a90f875211379bbce840520a905f11db7e0d28f3361ad946ebed6b7b8c7c7a5"
+      },
+      "releases/fabric/manifest.sigstore.json": {
+        "bytes": 10616,
+        "sha256": "40e9fa59d43660c167db0eb1d6fd7a89b847c54ba9bb546e6d4c75f005106baa"
+      },
+      "releases/fabric/provenance.json": {
+        "bytes": 2617,
+        "sha256": "f000a4f6c0f43acdcab68d78f0518cd8d30109130fed8e0e7c8085e0ee4967c0"
+      },
+      "releases/ml/manifest.json": {
+        "bytes": 711,
+        "sha256": "ca3d225044adfc9e413bd36cf1c346a4480c93c951a7abde6c664379bc42c2a2"
+      },
+      "releases/ml/manifest.sigstore.json": {
+        "bytes": 10543,
+        "sha256": "59fc2decb466c5e6b4dff2eda8beb2540cd426a727e04dfa9c8f17829992d98d"
+      },
+      "releases/ml/provenance.json": {
+        "bytes": 1379,
+        "sha256": "eea52ac9f0868da83398f6f5bda5e451242bc77905ac34834b95c17e11bb4465"
+      }
+    },
+    "path": "qualification-reports.tar.gz",
+    "sha256": "936e00e2c79eb7a0637a9b07b0327bcbd46615106113b5ea0eabe8cd31ce25bf"
+  },
+  "decision": "CLOSED_FOR_OWNER_APPROVED_ASYNCHRONOUS_LOCAL_DEVELOPMENT",
+  "decision_date": "2026-12-01",
+  "foundation_profile_enabled": false,
+  "issue": "https://github.com/stanimirivanov/kryvola-spec/issues/85",
+  "owner_acceptance": {
+    "detached_signature": false,
+    "retained_transcription": "owner-acceptance.txt",
+    "source": "Explicit project-owner instruction in the Codex project conversation"
+  },
+  "platform_source": "cf7a6979c8be008bf46a9bab9f37a4f529e3ba1c",
+  "platform_tree": "9dc40678166712fb4277f136c5adb4401ee392ff",
+  "prior_evidence": {
+    "availability": "Original hosted artifacts expired; temporary downloaded reports no longer present. Hashes below were recorded in the November 18 assessment, not reconstructed report files.",
+    "previously_observed_sha256": {
+      "m1-cluster-isolation.json": "766d42bd3e70e5f053dea10d26a29a6faf42487bb94e27a7e2f8da3e2b03d65b",
+      "m1-disclosure-report.json": "336e9956ed3fa7eac03a577f7579f360a3ea320937706e8e27bfd43b1dbea046",
+      "m1-recovery-report.json": "e8b7f620e05acc314cc3f8075afeb8b049f1f0ac9e0c15ddc323b89085eedb33"
+    },
+    "run_id": 44362997613
+  },
+  "production_deployment_authorized": false,
+  "production_ready": false,
+  "qualification": {
+    "checks": [
+      "All 13 hosted jobs succeeded on the exact assessed merged-main source.",
+      "Existing full recovery report validator passed: 16 cases.",
+      "Existing full disclosure report and versioned oracle validator passed: 10 cases.",
+      "Existing inference validator passed with exact published manifests and confidentiality-only receipt/release assurance.",
+      "Local and Kubernetes isolation evidence validated; all 25 input hashes in each matched producer source.",
+      "Hosted and committed supported-envelope checks passed; no production activation.",
+      "Exact published release bytes, keyless identities/provenance and scoped owner development approval verified.",
+      "API admission and startup observations checked."
+    ],
+    "disclosure_cases": 10,
+    "recovery_cases": 16
+  },
+  "record_kind": "administrative_M1_closeout_not_runtime_admission",
+  "release_subjects": {
+    "engines": {
+      "manifest_sha256": "1b1d661cadb74bd503f866cf6a081dc82c5afc327dbe0663c80bb2217ce63b42",
+      "source": "e9b0d104c22dc944e7c3e03b8afb0f2ca41e670c"
+    },
+    "fabric": {
+      "manifest_sha256": "9a90f875211379bbce840520a905f11db7e0d28f3361ad946ebed6b7b8c7c7a5",
+      "source": "5b68fcc7457654d58febb41b3100f41753be5751"
+    },
+    "ml": {
+      "manifest_sha256": "ca3d225044adfc9e413bd36cf1c346a4480c93c951a7abde6c664379bc42c2a2",
+      "source": "c630ef173072d48836dace2f68ec50717ae15d30"
+    }
+  },
+  "remaining_unqualified": [
+    "p95 latency",
+    "Engine key-cache behavior",
+    "OS/image cache state",
+    "Isolated native CPU stage timing",
+    "Network-wire byte counts",
+    "Host hardening and physical separation",
+    "Production threat model"
+  ],
+  "retained_run": {
+    "attempt": 2,
+    "attempt_url": "https://github.com/stanimirivanov/kryvola-platform/actions/runs/44379263979/attempts/2",
+    "conclusion": "success",
+    "jobs": 13,
+    "url": "https://github.com/stanimirivanov/kryvola-platform/actions/runs/44379263979"
+  },
+  "runtime_admission_token_issued": false,
+  "scope": {
+    "assurance": "CONFIDENTIALITY_ONLY",
+    "computation_integrity": "UNPROVEN",
+    "concurrency": 1,
+    "deployment": "locked_local_compose",
+    "distribution": "owner_approved_development_only",
+    "owner_keys": "FRESH",
+    "profile": "FHE-Q1",
+    "workload": "frozen_uint8_pair_circuit"
+  },
+  "task_scope": "M1-PR1 through M1-PR36; no M1-PR37"
+}

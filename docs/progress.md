@@ -1,5 +1,20 @@
 # Foundation progress
 
+## Current milestone status — 1 December 2026
+
+**M1 is closed for owner-approved asynchronous local development.** The owner
+accepted the measured envelope and its exclusions and requested M01 closure
+across all five repositories. See [the closeout](m1-closeout.md) and its retained
+public qualification reports, exact source/release bindings and hash inventory.
+This completes the agreed M1-PR1–M1-PR36 scope without inventing M1-PR37.
+
+The accepted path uses the frozen FHE-Q1 circuit, fresh owner keys and serial
+requests. p95 latency, key-cache behavior and the full production threat model
+remain unqualified. Confidentiality-only assurance and unproven computation
+integrity remain visible. Production, production deployment, foundation profile
+activation and acceptance-token publication remain disabled. The entries below
+are historical observations; their earlier status is preserved.
+
 ## Current milestone status — 31 October 2026
 
 **M0 is closed for the ratified non-production baseline.** See the
